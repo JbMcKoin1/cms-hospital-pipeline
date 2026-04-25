@@ -14,8 +14,10 @@ venv/
 .venv/
 *.egg-info/
 
-# Power BI — local/user-specific settings only
+# Power BI — local/user-specific files
 **/.pbi/localSettings.json
+**/.pbi/editorSettings.json
+**/.pbi/cache.abf
 *.pbix.tmp
 
 # IDE

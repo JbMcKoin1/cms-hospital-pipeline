@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "CMS Hospital Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "bd9eb6b1-6c58-4f36-aed7-253e0fdf7556"
+  }
+}

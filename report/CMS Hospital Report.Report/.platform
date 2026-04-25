@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "CMS Hospital Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2f3bfce5-b7d9-4f94-8876-59e0bf43e875"
+  }
+}

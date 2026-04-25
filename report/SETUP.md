@@ -25,38 +25,19 @@ All of these files are text/JSON and should be committed to git.
 
 ---
 
-## Parameterizing the data path
+## Data source paths
 
-So the report works on any machine, set up a query parameter for the repo root
-instead of hardcoding an absolute path.
+The report connects directly to the Parquet files in `pipeline/data/exports/`.
+The absolute paths are stored in the SemanticModel's M queries.
 
-In Power BI Desktop:
-1. **Transform Data → Manage Parameters → New Parameter**
-   - Name: `RepoRoot`
-   - Type: Text
-   - Current Value: `C:\path\to\your\cms-hospital-pipeline` (your local clone path)
-
-2. Edit each table's source in Power Query to use the parameter:
+If you move the repo to a different location, update the source paths in
+**Transform Data → Advanced Editor** for each of the three tables:
 
 ```
-// final_hospital_directory
-Source = Parquet.Document(
-    File.Contents(RepoRoot & "\pipeline\data\exports\final_hospital_directory.parquet")
-)
-
-// final_state_summary
-Source = Parquet.Document(
-    File.Contents(RepoRoot & "\pipeline\data\exports\final_state_summary.parquet")
-)
-
-// final_quality_metrics
-Source = Parquet.Document(
-    File.Contents(RepoRoot & "\pipeline\data\exports\final_quality_metrics.parquet")
-)
+pipeline\data\exports\final_hospital_directory.parquet
+pipeline\data\exports\final_state_summary.parquet
+pipeline\data\exports\final_quality_metrics.parquet
 ```
-
-The `RepoRoot` value is stored in `.pbi/localSettings.json` which is gitignored,
-so each developer sets their own path without it affecting others.
 
 ---
 
