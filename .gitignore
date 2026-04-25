@@ -1,0 +1,27 @@
+# Pipeline — generated database (binary, recreated by running the pipeline)
+pipeline/data/*.duckdb
+pipeline/data/*.duckdb.wal
+
+# pipeline/data/exports/ is intentionally tracked — Parquet files are small
+# and Power BI needs them to be present without requiring a pipeline run first.
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+*.egg-info/
+
+# Power BI — local/user-specific settings only
+**/.pbi/localSettings.json
+*.pbix.tmp
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

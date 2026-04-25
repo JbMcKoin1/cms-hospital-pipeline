@@ -1,0 +1,11 @@
+# CMS Hospital Data Pipeline - Dependencies
+# Install: pip install -r requirements.txt
+
+# Core ETL
+requests>=2.28.0
+pandas>=2.0.0
+duckdb>=0.10.0
+
+# Optional: For extended functionality
+# pyarrow>=14.0.0        # Parquet export for Power BI
+# python-dotenv>=1.0.0   # Environment variable management
