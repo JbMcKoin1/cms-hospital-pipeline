@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "92f8eef8640b0a23b2e3",
+  "position": {
+    "x": 20.940695296523518,
+    "y": 397.87321063394683,
+    "z": 4001,
+    "height": 119.75460122699387,
+    "width": 199.59100204498978,
+    "tabOrder": 4001
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_hospital_directory"
+                    }
+                  },
+                  "Property": "Total Hospitals"
+                }
+              },
+              "queryRef": "final_hospital_directory.Total Hospitals",
+              "nativeQueryRef": "Total Hospitals"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "final_hospital_directory"
+                  }
+                },
+                "Property": "Total Hospitals"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "1L"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "final_hospital_directory.Total Hospitals"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ecebfe42a19905c24b2e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "final_hospital_directory"
+              }
+            },
+            "Property": "Total Hospitals"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

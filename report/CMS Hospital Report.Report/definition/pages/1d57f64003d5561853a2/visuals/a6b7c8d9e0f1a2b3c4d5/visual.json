@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "a6b7c8d9e0f1a2b3c4d5",
+  "position": {
+    "x": 660,
+    "y": 130,
+    "z": 6000,
+    "height": 275,
+    "width": 600,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_hospital_directory"
+                    }
+                  },
+                  "Property": "rating_category"
+                }
+              },
+              "queryRef": "final_hospital_directory.rating_category",
+              "nativeQueryRef": "rating_category",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_hospital_directory"
+                    }
+                  },
+                  "Property": "Total Hospitals"
+                }
+              },
+              "queryRef": "final_hospital_directory.Total Hospitals",
+              "nativeQueryRef": "Total Hospitals"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

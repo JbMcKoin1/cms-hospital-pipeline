@@ -1,0 +1,113 @@
+table final_hospital_directory
+	lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6
+
+	measure 'Total Hospitals' = COUNTROWS('final_hospital_directory')
+		formatString: #,0
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d3
+
+	measure 'Avg Rating' = ROUND(AVERAGE('final_hospital_directory'[overall_rating]), 1)
+		formatString: 0.0
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d4
+
+	measure 'High Performing %' =
+			DIVIDE(
+			    COUNTROWS(FILTER('final_hospital_directory', [rating_category] = "High Performing")),
+			    COUNTROWS('final_hospital_directory')
+			)
+		formatString: 0.0%
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d5
+
+	measure 'ER Coverage %' =
+			DIVIDE(
+			    COUNTROWS(FILTER('final_hospital_directory', [has_emergency_services] = TRUE())),
+			    COUNTROWS('final_hospital_directory')
+			)
+		formatString: 0.0%
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d6
+
+	measure 'Rated Hospitals' = COUNTROWS(FILTER('final_hospital_directory', [overall_rating] <> BLANK()))
+		formatString: #,0
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d7
+
+	column facility_id
+		dataType: string
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c7
+		summarizeBy: none
+		sourceColumn: facility_id
+
+	column facility_name
+		dataType: string
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c8
+		summarizeBy: none
+		sourceColumn: facility_name
+
+	column city
+		dataType: string
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c9
+		summarizeBy: none
+		sourceColumn: city
+
+	column state
+		dataType: string
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5ca
+		summarizeBy: none
+		sourceColumn: state
+
+	column zip_code
+		dataType: string
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5cb
+		summarizeBy: none
+		sourceColumn: zip_code
+
+	column county
+		dataType: string
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5cc
+		summarizeBy: none
+		sourceColumn: county
+
+	column hospital_type
+		dataType: string
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5cd
+		summarizeBy: none
+		sourceColumn: hospital_type
+
+	column ownership_type
+		dataType: string
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5ce
+		summarizeBy: none
+		sourceColumn: ownership_type
+
+	column has_emergency_services
+		dataType: boolean
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5cf
+		summarizeBy: none
+		sourceColumn: has_emergency_services
+
+	column overall_rating
+		dataType: int64
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d0
+		summarizeBy: average
+		sourceColumn: overall_rating
+
+	column rating_category
+		dataType: string
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d1
+		summarizeBy: none
+		sourceColumn: rating_category
+
+	column last_updated
+		dataType: dateTime
+		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d2
+		summarizeBy: none
+		sourceColumn: last_updated
+
+	partition final_hospital_directory = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents("C:/Projects/Pipeline-project/pipeline-project/pipeline-project/pipeline/data/exports/final_hospital_directory.parquet"))
+				in
+					Source
+
+	annotation PBI_ResultType = Table
+

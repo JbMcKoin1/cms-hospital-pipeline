@@ -1,0 +1,95 @@
+table final_quality_metrics
+	lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7e8
+
+	measure 'Avg Domains Above Avg' = ROUND(AVERAGE('final_quality_metrics'[domains_above_average]), 1)
+		formatString: 0.0
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7f6
+
+	column facility_id
+		dataType: string
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7e9
+		summarizeBy: none
+		sourceColumn: facility_id
+
+	column facility_name
+		dataType: string
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7ea
+		summarizeBy: none
+		sourceColumn: facility_name
+
+	column state
+		dataType: string
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7eb
+		summarizeBy: none
+		sourceColumn: state
+
+	column hospital_type
+		dataType: string
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7ec
+		summarizeBy: none
+		sourceColumn: hospital_type
+
+	column overall_rating
+		dataType: int64
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7ed
+		summarizeBy: average
+		sourceColumn: overall_rating
+
+	column mortality_rating
+		dataType: string
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7ee
+		summarizeBy: none
+		sourceColumn: mortality_rating
+
+	column safety_rating
+		dataType: string
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7ef
+		summarizeBy: none
+		sourceColumn: safety_rating
+
+	column readmission_rating
+		dataType: string
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7f0
+		summarizeBy: none
+		sourceColumn: readmission_rating
+
+	column patient_experience_rating
+		dataType: string
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7f1
+		summarizeBy: none
+		sourceColumn: patient_experience_rating
+
+	column effectiveness_rating
+		dataType: string
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7f2
+		summarizeBy: none
+		sourceColumn: effectiveness_rating
+
+	column timeliness_rating
+		dataType: string
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7f3
+		summarizeBy: none
+		sourceColumn: timeliness_rating
+
+	column imaging_efficiency_rating
+		dataType: string
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7f4
+		summarizeBy: none
+		sourceColumn: imaging_efficiency_rating
+
+	column domains_above_average
+		dataType: int64
+		lineageTag: e3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7f5
+		summarizeBy: average
+		sourceColumn: domains_above_average
+
+	partition final_quality_metrics = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents("C:/Projects/Pipeline-project/pipeline-project/pipeline-project/pipeline/data/exports/final_quality_metrics.parquet"))
+				in
+					Source
+
+	annotation PBI_ResultType = Table
+

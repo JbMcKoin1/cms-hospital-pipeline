@@ -1,0 +1,9 @@
+relationship fhd-fss-state
+	fromColumn: final_hospital_directory.state
+	toColumn: final_state_summary.state
+
+relationship fhd-fqm-facilityid
+	crossFilteringBehavior: bothDirections
+	fromColumn: final_hospital_directory.facility_id
+	toColumn: final_quality_metrics.facility_id
+

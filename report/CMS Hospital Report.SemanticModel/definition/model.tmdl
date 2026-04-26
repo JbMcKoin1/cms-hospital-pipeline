@@ -10,5 +10,11 @@ annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_ProTooling = ["DevMode"]
 
+annotation PBI_QueryOrder = ["final_hospital_directory","final_state_summary","final_quality_metrics"]
+
+ref table final_hospital_directory
+ref table final_state_summary
+ref table final_quality_metrics
+
 ref cultureInfo en-US
 

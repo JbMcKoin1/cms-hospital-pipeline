@@ -1,0 +1,139 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "e6f7a8b9c0d1e2f3a4b5",
+  "position": {
+    "x": 240,
+    "y": 380,
+    "z": 4000,
+    "height": 320,
+    "width": 1020,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_quality_metrics"
+                    }
+                  },
+                  "Property": "facility_name"
+                }
+              },
+              "queryRef": "final_quality_metrics.facility_name",
+              "nativeQueryRef": "facility_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_quality_metrics"
+                    }
+                  },
+                  "Property": "state"
+                }
+              },
+              "queryRef": "final_quality_metrics.state",
+              "nativeQueryRef": "state"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_quality_metrics"
+                    }
+                  },
+                  "Property": "overall_rating"
+                }
+              },
+              "queryRef": "final_quality_metrics.overall_rating",
+              "nativeQueryRef": "overall_rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_quality_metrics"
+                    }
+                  },
+                  "Property": "mortality_rating"
+                }
+              },
+              "queryRef": "final_quality_metrics.mortality_rating",
+              "nativeQueryRef": "mortality_rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_quality_metrics"
+                    }
+                  },
+                  "Property": "safety_rating"
+                }
+              },
+              "queryRef": "final_quality_metrics.safety_rating",
+              "nativeQueryRef": "safety_rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_quality_metrics"
+                    }
+                  },
+                  "Property": "readmission_rating"
+                }
+              },
+              "queryRef": "final_quality_metrics.readmission_rating",
+              "nativeQueryRef": "readmission_rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_quality_metrics"
+                    }
+                  },
+                  "Property": "domains_above_average"
+                }
+              },
+              "queryRef": "final_quality_metrics.domains_above_average",
+              "nativeQueryRef": "domains_above_average"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "final_quality_metrics"
+                  }
+                },
+                "Property": "overall_rating"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,92 @@
+table final_state_summary
+	lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6d7
+
+	column state
+		dataType: string
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6d8
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: state
+
+	column total_hospitals
+		dataType: int64
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6d9
+		summarizeBy: sum
+		sourceColumn: total_hospitals
+
+	column hospitals_with_er
+		dataType: int64
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6da
+		summarizeBy: sum
+		sourceColumn: hospitals_with_er
+
+	column pct_with_er
+		dataType: double
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6db
+		summarizeBy: average
+		sourceColumn: pct_with_er
+
+	column rated_hospitals
+		dataType: int64
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6dc
+		summarizeBy: sum
+		sourceColumn: rated_hospitals
+
+	column avg_rating
+		dataType: double
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6dd
+		summarizeBy: average
+		sourceColumn: avg_rating
+
+	column high_performing_count
+		dataType: int64
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6de
+		summarizeBy: sum
+		sourceColumn: high_performing_count
+
+	column below_avg_count
+		dataType: int64
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6df
+		summarizeBy: sum
+		sourceColumn: below_avg_count
+
+	column government_owned
+		dataType: int64
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6e0
+		summarizeBy: sum
+		sourceColumn: government_owned
+
+	column for_profit
+		dataType: int64
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6e1
+		summarizeBy: sum
+		sourceColumn: for_profit
+
+	column non_profit
+		dataType: int64
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6e2
+		summarizeBy: sum
+		sourceColumn: non_profit
+
+	column acute_care_count
+		dataType: int64
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6e3
+		summarizeBy: sum
+		sourceColumn: acute_care_count
+
+	column critical_access_count
+		dataType: int64
+		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6e4
+		summarizeBy: sum
+		sourceColumn: critical_access_count
+
+	partition final_state_summary = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents("C:/Projects/Pipeline-project/pipeline-project/pipeline-project/pipeline/data/exports/final_state_summary.parquet"))
+				in
+					Source
+
+	annotation PBI_ResultType = Table
+

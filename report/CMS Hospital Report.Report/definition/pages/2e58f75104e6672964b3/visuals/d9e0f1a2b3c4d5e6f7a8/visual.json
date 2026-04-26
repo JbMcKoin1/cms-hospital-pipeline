@@ -1,0 +1,164 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "d9e0f1a2b3c4d5e6f7a8",
+  "position": {
+    "x": 240,
+    "y": 20,
+    "z": 1000,
+    "height": 340,
+    "width": 1020,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_state_summary"
+                    }
+                  },
+                  "Property": "state"
+                }
+              },
+              "queryRef": "final_state_summary.state",
+              "nativeQueryRef": "state"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_state_summary"
+                    }
+                  },
+                  "Property": "total_hospitals"
+                }
+              },
+              "queryRef": "final_state_summary.total_hospitals",
+              "nativeQueryRef": "total_hospitals"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_state_summary"
+                    }
+                  },
+                  "Property": "avg_rating"
+                }
+              },
+              "queryRef": "final_state_summary.avg_rating",
+              "nativeQueryRef": "avg_rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_state_summary"
+                    }
+                  },
+                  "Property": "high_performing_count"
+                }
+              },
+              "queryRef": "final_state_summary.high_performing_count",
+              "nativeQueryRef": "high_performing_count"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_state_summary"
+                    }
+                  },
+                  "Property": "below_avg_count"
+                }
+              },
+              "queryRef": "final_state_summary.below_avg_count",
+              "nativeQueryRef": "below_avg_count"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_state_summary"
+                    }
+                  },
+                  "Property": "hospitals_with_er"
+                }
+              },
+              "queryRef": "final_state_summary.hospitals_with_er",
+              "nativeQueryRef": "hospitals_with_er"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_state_summary"
+                    }
+                  },
+                  "Property": "pct_with_er"
+                }
+              },
+              "queryRef": "final_state_summary.pct_with_er",
+              "nativeQueryRef": "pct_with_er"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_state_summary"
+                    }
+                  },
+                  "Property": "non_profit"
+                }
+              },
+              "queryRef": "final_state_summary.non_profit",
+              "nativeQueryRef": "non_profit"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_state_summary"
+                    }
+                  },
+                  "Property": "for_profit"
+                }
+              },
+              "queryRef": "final_state_summary.for_profit",
+              "nativeQueryRef": "for_profit"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_state_summary"
+                    }
+                  },
+                  "Property": "government_owned"
+                }
+              },
+              "queryRef": "final_state_summary.government_owned",
+              "nativeQueryRef": "government_owned"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

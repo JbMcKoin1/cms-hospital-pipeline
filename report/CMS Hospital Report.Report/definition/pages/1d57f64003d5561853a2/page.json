@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "1d57f64003d5561853a2",
-  "displayName": "Page 1",
+  "displayName": "National Overview",
   "displayOption": "FitToPage",
   "height": 720,
   "width": 1280

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "d5e6f7a8b9c0d1e2f3a4",
+  "position": {
+    "x": 20.940695296523518,
+    "y": 517.62781186094071,
+    "z": 3000,
+    "height": 119.75460122699387,
+    "width": 199.59100204498978,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_quality_metrics"
+                    }
+                  },
+                  "Property": "Avg Domains Above Avg"
+                }
+              },
+              "queryRef": "final_quality_metrics.Avg Domains Above Avg",
+              "nativeQueryRef": "Avg Domains Above Avg"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "final_quality_metrics"
+                  }
+                },
+                "Property": "Avg Domains Above Avg"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "7bb7b24a8ca95d011259",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "final_quality_metrics"
+              }
+            },
+            "Property": "Avg Domains Above Avg"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

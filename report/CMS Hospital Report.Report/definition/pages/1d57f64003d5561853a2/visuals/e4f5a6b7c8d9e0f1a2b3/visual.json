@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "e4f5a6b7c8d9e0f1a2b3",
+  "position": {
+    "x": 935,
+    "y": 20,
+    "z": 4000,
+    "height": 90,
+    "width": 325,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "final_hospital_directory"
+                    }
+                  },
+                  "Property": "High Performing %"
+                }
+              },
+              "queryRef": "final_hospital_directory.High Performing %",
+              "nativeQueryRef": "High Performing %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "final_hospital_directory"
+                  }
+                },
+                "Property": "High Performing %"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
