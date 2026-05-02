@@ -51,6 +51,18 @@
         "isDefaultSort": true
       }
     },
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "true" } } },
+            "color": { "solid": { "color": "#595959" } },
+            "fontSize": { "expr": { "Literal": { "Value": "11D" } } },
+            "fontFamily": { "expr": { "Literal": { "Value": "'Segoe UI'" } } }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
   },
   "filterConfig": {

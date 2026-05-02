@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "a6b7c8d9e0f1a2b3c4d5",
   "position": {
-    "x": 660,
-    "y": 130,
+    "x": 888,
+    "y": 156,
     "z": 6000,
-    "height": 275,
-    "width": 600,
+    "height": 270,
+    "width": 380,
     "tabOrder": 6000
   },
   "visual": {
@@ -52,6 +52,20 @@
         }
       }
     },
-    "drillFilterOtherVisuals": true
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "title": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "true" } } },
+            "text": { "expr": { "Literal": { "Value": "'Rating Distribution'" } } },
+            "fontColor": { "solid": { "color": "#252525" } },
+            "fontSize": { "expr": { "Literal": { "Value": "11D" } } },
+            "fontFamily": { "expr": { "Literal": { "Value": "'Segoe UI'" } } },
+            "bold": { "expr": { "Literal": { "Value": "true" } } }
+          }
+        }
+      ]
+    }
   }
 }

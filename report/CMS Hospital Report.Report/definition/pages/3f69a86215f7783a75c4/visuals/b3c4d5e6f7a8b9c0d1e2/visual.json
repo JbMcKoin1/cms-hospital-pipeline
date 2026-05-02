@@ -89,6 +89,18 @@
       }
     },
     "objects": {
+      "title": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "true" } } },
+            "text": { "expr": { "Literal": { "Value": "'Rating by Hospital Type'" } } },
+            "fontColor": { "solid": { "color": "#252525" } },
+            "fontSize": { "expr": { "Literal": { "Value": "11D" } } },
+            "fontFamily": { "expr": { "Literal": { "Value": "'Segoe UI'" } } },
+            "bold": { "expr": { "Literal": { "Value": "true" } } }
+          }
+        }
+      ],
       "legend": [
         {
           "properties": {

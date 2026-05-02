@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "e4f5a6b7c8d9e0f1a2b3",
   "position": {
-    "x": 935,
-    "y": 20,
+    "x": 963,
+    "y": 64,
     "z": 4000,
-    "height": 90,
-    "width": 325,
+    "height": 80,
+    "width": 305,
     "tabOrder": 4000
   },
   "visual": {
@@ -51,6 +51,18 @@
         "isDefaultSort": true
       }
     },
-    "drillFilterOtherVisuals": true
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "true" } } },
+            "color": { "solid": { "color": "#595959" } },
+            "fontSize": { "expr": { "Literal": { "Value": "11D" } } },
+            "fontFamily": { "expr": { "Literal": { "Value": "'Segoe UI'" } } }
+          }
+        }
+      ]
+    }
   }
 }

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "f5a6b7c8d9e0f1a2b3c4",
   "position": {
-    "x": 20,
-    "y": 130,
+    "x": 12,
+    "y": 156,
     "z": 5000,
-    "height": 560,
-    "width": 620,
+    "height": 552,
+    "width": 864,
     "tabOrder": 5000
   },
   "visual": {
@@ -61,13 +61,25 @@
       }
     },
     "objects": {
+      "title": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "true" } } },
+            "text": { "expr": { "Literal": { "Value": "'Avg Rating by State'" } } },
+            "fontColor": { "solid": { "color": "#252525" } },
+            "fontSize": { "expr": { "Literal": { "Value": "11D" } } },
+            "fontFamily": { "expr": { "Literal": { "Value": "'Segoe UI'" } } },
+            "bold": { "expr": { "Literal": { "Value": "true" } } }
+          }
+        }
+      ],
       "mapControls": [
         {
           "properties": {
             "zoom": {
               "expr": {
                 "Literal": {
-                  "Value": "2.22D"
+                  "Value": "2.3D"
                 }
               }
             },
