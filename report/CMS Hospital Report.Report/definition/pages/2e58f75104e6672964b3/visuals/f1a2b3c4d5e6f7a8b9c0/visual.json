@@ -23,11 +23,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "state"
+                  "Property": "State"
                 }
               },
-              "queryRef": "final_state_summary.state",
-              "nativeQueryRef": "state",
+              "queryRef": "final_state_summary.State",
+              "nativeQueryRef": "State",
               "active": true
             }
           ]
@@ -44,7 +44,7 @@
                           "Entity": "final_state_summary"
                         }
                       },
-                      "Property": "high_performing_count"
+                      "Property": "High Performing"
                     }
                   },
                   "Function": 0
@@ -63,7 +63,7 @@
                           "Entity": "final_state_summary"
                         }
                       },
-                      "Property": "below_avg_count"
+                      "Property": "Below Average"
                     }
                   },
                   "Function": 0
@@ -87,7 +87,7 @@
                         "Entity": "final_state_summary"
                       }
                     },
-                    "Property": "high_performing_count"
+                    "Property": "High Performing"
                   }
                 },
                 "Function": 0

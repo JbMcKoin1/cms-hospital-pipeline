@@ -23,11 +23,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "state"
+                  "Property": "State"
                 }
               },
-              "queryRef": "final_state_summary.state",
-              "nativeQueryRef": "state"
+              "queryRef": "final_state_summary.State",
+              "nativeQueryRef": "State"
             },
             {
               "field": {
@@ -37,11 +37,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "total_hospitals"
+                  "Property": "Total Hospitals"
                 }
               },
-              "queryRef": "final_state_summary.total_hospitals",
-              "nativeQueryRef": "total_hospitals"
+              "queryRef": "final_state_summary.Total Hospitals",
+              "nativeQueryRef": "Total Hospitals"
             },
             {
               "field": {
@@ -51,11 +51,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "avg_rating"
+                  "Property": "Avg Rating"
                 }
               },
-              "queryRef": "final_state_summary.avg_rating",
-              "nativeQueryRef": "avg_rating"
+              "queryRef": "final_state_summary.Avg Rating",
+              "nativeQueryRef": "Avg Rating"
             },
             {
               "field": {
@@ -65,11 +65,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "high_performing_count"
+                  "Property": "High Performing"
                 }
               },
-              "queryRef": "final_state_summary.high_performing_count",
-              "nativeQueryRef": "high_performing_count"
+              "queryRef": "final_state_summary.High Performing",
+              "nativeQueryRef": "High Performing"
             },
             {
               "field": {
@@ -79,11 +79,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "below_avg_count"
+                  "Property": "Below Average"
                 }
               },
-              "queryRef": "final_state_summary.below_avg_count",
-              "nativeQueryRef": "below_avg_count"
+              "queryRef": "final_state_summary.Below Average",
+              "nativeQueryRef": "Below Average"
             },
             {
               "field": {
@@ -93,11 +93,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "hospitals_with_er"
+                  "Property": "Hospitals w/ ER"
                 }
               },
-              "queryRef": "final_state_summary.hospitals_with_er",
-              "nativeQueryRef": "hospitals_with_er"
+              "queryRef": "final_state_summary.Hospitals w/ ER",
+              "nativeQueryRef": "Hospitals w/ ER"
             },
             {
               "field": {
@@ -107,11 +107,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "pct_with_er"
+                  "Property": "ER Coverage %"
                 }
               },
-              "queryRef": "final_state_summary.pct_with_er",
-              "nativeQueryRef": "pct_with_er"
+              "queryRef": "final_state_summary.ER Coverage %",
+              "nativeQueryRef": "ER Coverage %"
             },
             {
               "field": {
@@ -121,11 +121,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "non_profit"
+                  "Property": "Non-Profit"
                 }
               },
-              "queryRef": "final_state_summary.non_profit",
-              "nativeQueryRef": "non_profit"
+              "queryRef": "final_state_summary.Non-Profit",
+              "nativeQueryRef": "Non-Profit"
             },
             {
               "field": {
@@ -135,11 +135,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "for_profit"
+                  "Property": "For-Profit"
                 }
               },
-              "queryRef": "final_state_summary.for_profit",
-              "nativeQueryRef": "for_profit"
+              "queryRef": "final_state_summary.For-Profit",
+              "nativeQueryRef": "For-Profit"
             },
             {
               "field": {
@@ -149,11 +149,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "government_owned"
+                  "Property": "Govt Owned"
                 }
               },
-              "queryRef": "final_state_summary.government_owned",
-              "nativeQueryRef": "government_owned"
+              "queryRef": "final_state_summary.Govt Owned",
+              "nativeQueryRef": "Govt Owned"
             }
           ]
         }

@@ -23,11 +23,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "state"
+                  "Property": "State"
                 }
               },
-              "queryRef": "final_state_summary.state",
-              "nativeQueryRef": "state"
+              "queryRef": "final_state_summary.State",
+              "nativeQueryRef": "State"
             }
           ]
         }

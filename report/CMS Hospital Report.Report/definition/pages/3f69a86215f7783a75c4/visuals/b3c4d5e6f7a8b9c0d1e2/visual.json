@@ -23,11 +23,11 @@
                       "Entity": "final_quality_metrics"
                     }
                   },
-                  "Property": "overall_rating"
+                  "Property": "Overall Rating"
                 }
               },
-              "queryRef": "final_quality_metrics.overall_rating",
-              "nativeQueryRef": "overall_rating",
+              "queryRef": "final_quality_metrics.Overall Rating",
+              "nativeQueryRef": "Overall Rating",
               "active": true
             }
           ]
@@ -42,11 +42,11 @@
                       "Entity": "final_quality_metrics"
                     }
                   },
-                  "Property": "hospital_type"
+                  "Property": "Hospital Type"
                 }
               },
-              "queryRef": "final_quality_metrics.hospital_type",
-              "nativeQueryRef": "hospital_type"
+              "queryRef": "final_quality_metrics.Hospital Type",
+              "nativeQueryRef": "Hospital Type"
             }
           ]
         },
@@ -135,7 +135,7 @@
                 "Entity": "final_quality_metrics"
               }
             },
-            "Property": "overall_rating"
+            "Property": "Overall Rating"
           }
         },
         "type": "Advanced"
@@ -149,7 +149,7 @@
                 "Entity": "final_quality_metrics"
               }
             },
-            "Property": "hospital_type"
+            "Property": "Hospital Type"
           }
         },
         "type": "Categorical"

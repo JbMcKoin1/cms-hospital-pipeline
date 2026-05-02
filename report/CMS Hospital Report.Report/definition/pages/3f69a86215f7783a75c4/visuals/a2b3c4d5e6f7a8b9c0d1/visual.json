@@ -23,11 +23,11 @@
                       "Entity": "final_quality_metrics"
                     }
                   },
-                  "Property": "hospital_type"
+                  "Property": "Hospital Type"
                 }
               },
-              "queryRef": "final_quality_metrics.hospital_type",
-              "nativeQueryRef": "hospital_type",
+              "queryRef": "final_quality_metrics.Hospital Type",
+              "nativeQueryRef": "Hospital Type",
               "active": true
             }
           ]
@@ -79,7 +79,7 @@
                 "Entity": "final_quality_metrics"
               }
             },
-            "Property": "hospital_type"
+            "Property": "Hospital Type"
           }
         },
         "type": "Categorical"

@@ -23,11 +23,11 @@
                       "Entity": "final_quality_metrics"
                     }
                   },
-                  "Property": "mortality_rating"
+                  "Property": "Mortality Rating"
                 }
               },
-              "queryRef": "final_quality_metrics.mortality_rating",
-              "nativeQueryRef": "mortality_rating",
+              "queryRef": "final_quality_metrics.Mortality Rating",
+              "nativeQueryRef": "Mortality Rating",
               "active": true
             }
           ]
