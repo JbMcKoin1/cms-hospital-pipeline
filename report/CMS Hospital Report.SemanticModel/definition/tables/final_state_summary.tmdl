@@ -1,80 +1,80 @@
 table final_state_summary
 	lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6d7
 
-	column state
+	column State
 		dataType: string
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6d8
 		dataCategory: StateOrProvince
 		summarizeBy: none
 		sourceColumn: state
 
-	column total_hospitals
+	column 'Total Hospitals'
 		dataType: int64
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6d9
 		summarizeBy: sum
 		sourceColumn: total_hospitals
 
-	column hospitals_with_er
+	column 'Hospitals w/ ER'
 		dataType: int64
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6da
 		summarizeBy: sum
 		sourceColumn: hospitals_with_er
 
-	column pct_with_er
+	column 'ER Coverage %'
 		dataType: double
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6db
 		summarizeBy: average
 		sourceColumn: pct_with_er
 
-	column rated_hospitals
+	column 'Rated Hospitals'
 		dataType: int64
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6dc
 		summarizeBy: sum
 		sourceColumn: rated_hospitals
 
-	column avg_rating
+	column 'Avg Rating'
 		dataType: double
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6dd
 		summarizeBy: average
 		sourceColumn: avg_rating
 
-	column high_performing_count
+	column 'High Performing'
 		dataType: int64
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6de
 		summarizeBy: sum
 		sourceColumn: high_performing_count
 
-	column below_avg_count
+	column 'Below Average'
 		dataType: int64
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6df
 		summarizeBy: sum
 		sourceColumn: below_avg_count
 
-	column government_owned
+	column 'Govt Owned'
 		dataType: int64
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6e0
 		summarizeBy: sum
 		sourceColumn: government_owned
 
-	column for_profit
+	column 'For-Profit'
 		dataType: int64
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6e1
 		summarizeBy: sum
 		sourceColumn: for_profit
 
-	column non_profit
+	column 'Non-Profit'
 		dataType: int64
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6e2
 		summarizeBy: sum
 		sourceColumn: non_profit
 
-	column acute_care_count
+	column 'Acute Care'
 		dataType: int64
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6e3
 		summarizeBy: sum
 		sourceColumn: acute_care_count
 
-	column critical_access_count
+	column 'Critical Access'
 		dataType: int64
 		lineageTag: d2b3c4d5-e6f7-a8b9-c0d1-e2f3a4b5c6e4
 		summarizeBy: sum
@@ -89,4 +89,3 @@ table final_state_summary
 					Source
 
 	annotation PBI_ResultType = Table
-

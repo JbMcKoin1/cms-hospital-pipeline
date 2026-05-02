@@ -5,13 +5,13 @@ table final_hospital_directory
 		formatString: #,0
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d3
 
-	measure 'Avg Rating' = ROUND(AVERAGE('final_hospital_directory'[overall_rating]), 1)
+	measure 'Avg Rating' = ROUND(AVERAGE('final_hospital_directory'[Overall Rating]), 1)
 		formatString: 0.0
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d4
 
 	measure 'High Performing %' =
 			DIVIDE(
-			    COUNTROWS(FILTER('final_hospital_directory', [rating_category] = "High Performing")),
+			    COUNTROWS(FILTER('final_hospital_directory', [Rating Category] = "High Performing")),
 			    COUNTROWS('final_hospital_directory')
 			)
 		formatString: 0.0%
@@ -19,83 +19,83 @@ table final_hospital_directory
 
 	measure 'ER Coverage %' =
 			DIVIDE(
-			    COUNTROWS(FILTER('final_hospital_directory', [has_emergency_services] = TRUE())),
+			    COUNTROWS(FILTER('final_hospital_directory', [Has ER] = TRUE())),
 			    COUNTROWS('final_hospital_directory')
 			)
 		formatString: 0.0%
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d6
 
-	measure 'Rated Hospitals' = COUNTROWS(FILTER('final_hospital_directory', [overall_rating] <> BLANK()))
+	measure 'Rated Hospitals' = COUNTROWS(FILTER('final_hospital_directory', [Overall Rating] <> BLANK()))
 		formatString: #,0
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d7
 
-	column facility_id
+	column 'Facility ID'
 		dataType: string
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c7
 		summarizeBy: none
 		sourceColumn: facility_id
 
-	column facility_name
+	column 'Facility Name'
 		dataType: string
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c8
 		summarizeBy: none
 		sourceColumn: facility_name
 
-	column city
+	column City
 		dataType: string
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c9
 		summarizeBy: none
 		sourceColumn: city
 
-	column state
+	column State
 		dataType: string
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5ca
 		summarizeBy: none
 		sourceColumn: state
 
-	column zip_code
+	column 'ZIP Code'
 		dataType: string
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5cb
 		summarizeBy: none
 		sourceColumn: zip_code
 
-	column county
+	column County
 		dataType: string
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5cc
 		summarizeBy: none
 		sourceColumn: county
 
-	column hospital_type
+	column 'Hospital Type'
 		dataType: string
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5cd
 		summarizeBy: none
 		sourceColumn: hospital_type
 
-	column ownership_type
+	column 'Ownership Type'
 		dataType: string
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5ce
 		summarizeBy: none
 		sourceColumn: ownership_type
 
-	column has_emergency_services
+	column 'Has ER'
 		dataType: boolean
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5cf
 		summarizeBy: none
 		sourceColumn: has_emergency_services
 
-	column overall_rating
+	column 'Overall Rating'
 		dataType: int64
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d0
 		summarizeBy: average
 		sourceColumn: overall_rating
 
-	column rating_category
+	column 'Rating Category'
 		dataType: string
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d1
 		summarizeBy: none
 		sourceColumn: rating_category
 
-	column last_updated
+	column 'Last Updated'
 		dataType: dateTime
 		lineageTag: c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5d2
 		summarizeBy: none
@@ -110,4 +110,3 @@ table final_hospital_directory
 					Source
 
 	annotation PBI_ResultType = Table
-

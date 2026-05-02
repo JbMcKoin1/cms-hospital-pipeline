@@ -23,11 +23,11 @@
                       "Entity": "final_state_summary"
                     }
                   },
-                  "Property": "state"
+                  "Property": "State"
                 }
               },
-              "queryRef": "final_state_summary.state",
-              "nativeQueryRef": "state",
+              "queryRef": "final_state_summary.State",
+              "nativeQueryRef": "State",
               "active": true
             }
           ]
@@ -47,7 +47,7 @@
                           "Entity": "final_state_summary"
                         }
                       },
-                      "Property": "avg_rating"
+                      "Property": "Avg Rating"
                     }
                   },
                   "Function": 1
@@ -114,7 +114,7 @@
                 "Entity": "final_state_summary"
               }
             },
-            "Property": "state"
+            "Property": "State"
           }
         },
         "type": "Categorical"
@@ -130,7 +130,7 @@
                     "Entity": "final_state_summary"
                   }
                 },
-                "Property": "avg_rating"
+                "Property": "Avg Rating"
               }
             },
             "Function": 1

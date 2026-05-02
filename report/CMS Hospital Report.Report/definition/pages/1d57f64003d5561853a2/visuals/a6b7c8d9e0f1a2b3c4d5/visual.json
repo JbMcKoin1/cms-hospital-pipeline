@@ -23,11 +23,11 @@
                       "Entity": "final_hospital_directory"
                     }
                   },
-                  "Property": "rating_category"
+                  "Property": "Rating Category"
                 }
               },
-              "queryRef": "final_hospital_directory.rating_category",
-              "nativeQueryRef": "rating_category",
+              "queryRef": "final_hospital_directory.Rating Category",
+              "nativeQueryRef": "Rating Category",
               "active": true
             }
           ]

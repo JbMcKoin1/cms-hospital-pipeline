@@ -23,11 +23,11 @@
                       "Entity": "final_hospital_directory"
                     }
                   },
-                  "Property": "ownership_type"
+                  "Property": "Ownership Type"
                 }
               },
-              "queryRef": "final_hospital_directory.ownership_type",
-              "nativeQueryRef": "ownership_type",
+              "queryRef": "final_hospital_directory.Ownership Type",
+              "nativeQueryRef": "Ownership Type",
               "active": true
             }
           ]
