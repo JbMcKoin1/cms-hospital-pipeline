@@ -50,22 +50,47 @@
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "final_hospital_directory"
+                  }
+                },
+                "Property": "Total Hospitals"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
       }
     },
-    "drillFilterOtherVisuals": true,
     "objects": {
-      "title": [
+      "categoryAxis": [
         {
           "properties": {
-            "show": { "expr": { "Literal": { "Value": "true" } } },
-            "text": { "expr": { "Literal": { "Value": "'Hospitals by Ownership'" } } },
-            "fontColor": { "solid": { "color": "#252525" } },
-            "fontSize": { "expr": { "Literal": { "Value": "11D" } } },
-            "fontFamily": { "expr": { "Literal": { "Value": "'Segoe UI'" } } },
-            "bold": { "expr": { "Literal": { "Value": "true" } } }
+            "maxMarginFactor": {
+              "expr": {
+                "Literal": {
+                  "Value": "35L"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

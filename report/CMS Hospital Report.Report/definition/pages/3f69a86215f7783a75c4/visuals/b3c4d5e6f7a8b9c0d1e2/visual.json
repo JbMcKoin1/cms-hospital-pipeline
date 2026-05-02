@@ -89,18 +89,6 @@
       }
     },
     "objects": {
-      "title": [
-        {
-          "properties": {
-            "show": { "expr": { "Literal": { "Value": "true" } } },
-            "text": { "expr": { "Literal": { "Value": "'Rating by Hospital Type'" } } },
-            "fontColor": { "solid": { "color": "#252525" } },
-            "fontSize": { "expr": { "Literal": { "Value": "11D" } } },
-            "fontFamily": { "expr": { "Literal": { "Value": "'Segoe UI'" } } },
-            "bold": { "expr": { "Literal": { "Value": "true" } } }
-          }
-        }
-      ],
       "legend": [
         {
           "properties": {
@@ -123,51 +111,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "8c86a2f7270b1e62bdd6",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "final_quality_metrics"
-              }
-            },
-            "Property": "Overall Rating"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "862e9f7102b7147c1876",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "final_quality_metrics"
-              }
-            },
-            "Property": "Hospital Type"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "6054a020e60b4e4d110e",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "final_hospital_directory"
-              }
-            },
-            "Property": "Total Hospitals"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

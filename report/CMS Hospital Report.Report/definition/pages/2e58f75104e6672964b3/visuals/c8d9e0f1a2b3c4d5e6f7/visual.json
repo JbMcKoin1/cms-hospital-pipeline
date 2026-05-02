@@ -13,7 +13,7 @@
     "visualType": "slicer",
     "query": {
       "queryState": {
-        "Field": {
+        "Values": {
           "projections": [
             {
               "field": {
@@ -27,23 +27,47 @@
                 }
               },
               "queryRef": "final_state_summary.State",
-              "nativeQueryRef": "State"
+              "nativeQueryRef": "State",
+              "active": true
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "final_state_summary"
+                  }
+                },
+                "Property": "State"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
       }
     },
     "objects": {
-      "title": [
+      "data": [
         {
           "properties": {
-            "show": { "expr": { "Literal": { "Value": "true" } } },
-            "text": { "expr": { "Literal": { "Value": "'State Filter'" } } },
-            "fontColor": { "solid": { "color": "#252525" } },
-            "fontSize": { "expr": { "Literal": { "Value": "11D" } } },
-            "fontFamily": { "expr": { "Literal": { "Value": "'Segoe UI'" } } },
-            "bold": { "expr": { "Literal": { "Value": "true" } } }
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Basic'"
+                }
+              }
+            }
           }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
         }
       ]
     },

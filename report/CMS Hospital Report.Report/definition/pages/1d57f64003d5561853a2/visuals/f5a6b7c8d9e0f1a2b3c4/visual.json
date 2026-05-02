@@ -32,9 +32,6 @@
             }
           ]
         },
-        "Color": {
-          "projections": []
-        },
         "Size": {
           "projections": [
             {
@@ -61,18 +58,6 @@
       }
     },
     "objects": {
-      "title": [
-        {
-          "properties": {
-            "show": { "expr": { "Literal": { "Value": "true" } } },
-            "text": { "expr": { "Literal": { "Value": "'Avg Rating by State'" } } },
-            "fontColor": { "solid": { "color": "#252525" } },
-            "fontSize": { "expr": { "Literal": { "Value": "11D" } } },
-            "fontFamily": { "expr": { "Literal": { "Value": "'Segoe UI'" } } },
-            "bold": { "expr": { "Literal": { "Value": "true" } } }
-          }
-        }
-      ],
       "mapControls": [
         {
           "properties": {
@@ -102,42 +87,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "8d1d7e198359d7ba15be",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "final_state_summary"
-              }
-            },
-            "Property": "State"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "375961e649aaa0bc20a7",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "final_state_summary"
-                  }
-                },
-                "Property": "Avg Rating"
-              }
-            },
-            "Function": 1
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

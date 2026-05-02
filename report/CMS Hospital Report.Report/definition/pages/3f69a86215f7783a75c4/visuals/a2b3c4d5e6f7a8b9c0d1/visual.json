@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "a2b3c4d5e6f7a8b9c0d1",
   "position": {
-    "x": 20,
-    "y": 20,
+    "x": 19.692307692307693,
+    "y": 20.307692307692307,
     "z": 0,
-    "height": 340,
+    "height": 339.69230769230768,
     "width": 200,
     "tabOrder": 0
   },
@@ -35,18 +35,6 @@
       }
     },
     "objects": {
-      "title": [
-        {
-          "properties": {
-            "show": { "expr": { "Literal": { "Value": "true" } } },
-            "text": { "expr": { "Literal": { "Value": "'Hospital Type'" } } },
-            "fontColor": { "solid": { "color": "#252525" } },
-            "fontSize": { "expr": { "Literal": { "Value": "11D" } } },
-            "fontFamily": { "expr": { "Literal": { "Value": "'Segoe UI'" } } },
-            "bold": { "expr": { "Literal": { "Value": "true" } } }
-          }
-        }
-      ],
       "data": [
         {
           "properties": {
@@ -67,23 +55,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "b5b5bf900a87ad10b211",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "final_quality_metrics"
-              }
-            },
-            "Property": "Hospital Type"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

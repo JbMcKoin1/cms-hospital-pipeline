@@ -92,3 +92,4 @@ table final_quality_metrics
 					Source
 
 	annotation PBI_ResultType = Table
+

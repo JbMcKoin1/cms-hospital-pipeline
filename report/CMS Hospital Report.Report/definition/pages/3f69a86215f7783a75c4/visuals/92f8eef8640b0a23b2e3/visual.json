@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "92f8eef8640b0a23b2e3",
   "position": {
-    "x": 20.940695296523518,
-    "y": 397.87321063394683,
-    "z": 4001,
+    "x": 20.286298568507156,
+    "y": 380.20449897750512,
+    "z": 5000,
     "height": 119.75460122699387,
     "width": 199.59100204498978,
-    "tabOrder": 4001
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -52,16 +52,6 @@
       }
     },
     "objects": {
-      "labels": [
-        {
-          "properties": {
-            "show": { "expr": { "Literal": { "Value": "true" } } },
-            "color": { "solid": { "color": "#595959" } },
-            "fontSize": { "expr": { "Literal": { "Value": "11D" } } },
-            "fontFamily": { "expr": { "Literal": { "Value": "'Segoe UI'" } } }
-          }
-        }
-      ],
       "value": [
         {
           "properties": {
@@ -80,23 +70,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "ecebfe42a19905c24b2e",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "final_hospital_directory"
-              }
-            },
-            "Property": "Total Hospitals"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

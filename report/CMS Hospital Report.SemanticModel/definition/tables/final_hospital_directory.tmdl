@@ -110,3 +110,4 @@ table final_hospital_directory
 					Source
 
 	annotation PBI_ResultType = Table
+
